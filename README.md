@@ -34,3 +34,113 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+# Blue Buds School Website
+
+A modern, responsive school website developed for **Blue Buds School** as part of an internship assessment project.
+
+## Live Features
+
+- Responsive Design (Mobile, Tablet, Desktop)
+- Modern UI/UX
+- Home Page with Hero Section
+- About Us Page
+- Admissions Page with Admission Form
+- Academics Page
+- Facilities Page
+- Gallery Page
+- Notice Board
+- Contact Page with Contact Form
+- Google Maps Integration
+- SEO-Friendly Structure
+- Fast Loading Performance
+- Mobile Navigation Menu
+
+## Tech Stack
+
+- Next.js
+- React
+- TypeScript
+- Tailwind CSS
+- Shadcn UI
+- Lucide React
+
+## Project Structure
+
+```text
+src/
+├── app/
+├── components/
+├── data/
+├── lib/
+└── public/
+```
+
+## Installation
+
+Clone the repository:
+
+```bash
+git clone <repository-url>
+cd blue-buds-school
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run development server:
+
+```bash
+npm run dev
+```
+
+Open:
+
+```text
+http://localhost:3000
+```
+
+## Build for Production
+
+```bash
+npm run build
+npm start
+```
+
+## Pages
+
+- Home
+- About Us
+- Admissions
+- Academics
+- Facilities
+- Gallery
+- Notice Board
+- Contact Us
+
+## Performance & Accessibility
+
+- Responsive Layout
+- Semantic HTML
+- Optimized Images
+- SEO Metadata
+- Clean Component Architecture
+
+## Screenshots
+
+### Home Page
+![Home Page](screenshots/home.png)
+
+### Gallery Page
+![Gallery Page](screenshots/gallery.png)
+
+## Author
+
+Prince Chouhan
+
+## License
+
+This project was created for educational and internship assessment purposes.
